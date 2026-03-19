@@ -1,0 +1,32 @@
+{
+  "name": "productivity-tracker",
+  "version": "1.0.0",
+  "description": "Personal productivity tracking and analysis skill - records activities, tracks time, categorizes tasks, and generates daily insights",
+  "main": "SKILL.md",
+  "keywords": [
+    "productivity",
+    "time-tracking",
+    "analytics",
+    "daily-log",
+    "efficiency",
+    "work-life-balance",
+    "openclaw-skill"
+  ],
+  "author": "harrylabsj",
+  "license": "MIT",
+  "homepage": "https://clawhub.ai/harrylabsj/productivity-tracker",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/harrylabsj/productivity-tracker.git"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "jest"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  }
+}
