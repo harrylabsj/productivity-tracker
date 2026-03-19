@@ -5,14 +5,20 @@ description: |
   tracks time, categorizes tasks, and generates daily logs with insights and suggestions for improvement.
   Use when user wants to track time, log activities, analyze productivity patterns, or get daily work/life summaries.
 triggers:
+  - start
+  - complete
+  - log
+  - what did I do today
+  - productivity
+  - time tracking
+  - work log
+  - efficiency analysis
   - 开始
   - 完成
   - 记录
   - 我今天做了什么
-  -  productivity
   - 时间追踪
   - 工作日志
-  - 效率分析
 ---
 
 # Productivity Tracker
@@ -22,18 +28,21 @@ Track, categorize, and analyze your work and life activities to improve efficien
 ## Input Methods
 
 ### Voice/Text Input
-- **Start Activity**: "开始 [活动名称]" / "start [activity]"
-- **Complete Activity**: "完成 [活动名称]" / "complete [activity]"
-- **Quick Log**: "记录 [活动] 花了 [时长]" / "log [activity] took [duration]"
+- **Start Activity**: "start [activity name]" / "开始 [activity name]"
+- **Complete Activity**: "complete" / "完成"
+- **Quick Log**: "log [activity] took [duration]" / "记录 [activity] [duration]"
 
 ### Natural Language Examples
 ```
+"start coding"
+"start meeting"
+"complete"
+"log workout 45 minutes"
+"what did I do today"
+"analyze my productivity this week"
 "开始写代码"
-"开始开会"
-"完成邮件处理"
+"完成"
 "记录健身 45分钟"
-"今天做了什么"
-"分析我本周的效率"
 ```
 
 ## Core Features
@@ -60,37 +69,37 @@ Auto-categorize activities into:
 
 ### 4. Daily Report Generation
 ```markdown
-# 2026-03-19 工作日志
+# 2026-03-19 Work Log
 
-## 今日概览
-- 总活动数: 12
-- 专注时长: 6.5小时
-- 休息时长: 2小时
-- 工作/生活比: 65%/35%
+## Overview
+- Total activities: 12
+- Focus time: 6.5 hours
+- Rest time: 2 hours
+- Work/Life ratio: 65%/35%
 
-## 时间分布
-| 类别 | 时长 | 占比 |
-|------|------|------|
-| 深度工作 | 4h | 40% |
-| 会议沟通 | 1.5h | 15% |
-| 学习提升 | 1h | 10% |
-| 生活事务 | 2h | 20% |
-| 休息放松 | 1.5h | 15% |
+## Time Distribution
+| Category | Duration | Percentage |
+|----------|----------|------------|
+| Deep Work | 4h | 40% |
+| Meetings | 1.5h | 15% |
+| Learning | 1h | 10% |
+| Life Tasks | 2h | 20% |
+| Rest | 1.5h | 15% |
 
-## 关键活动
-- ✅ 完成项目文档 (2h, 深度工作)
-- ✅ 团队周会 (1h, 会议沟通)
-- ✅ 阅读技术文章 (45min, 学习提升)
+## Key Activities
+- ✅ Completed project docs (2h, Deep Work)
+- ✅ Team weekly meeting (1h, Meetings)
+- ✅ Read tech article (45min, Learning)
 
-## 效率洞察
-🎯 今日亮点: 上午9-11点专注度最高，完成核心任务
-⚠️ 改进空间: 下午3-4点有频繁中断，建议预留整块时间
-📊 趋势: 本周深度工作时间比上周增加15%
+## Insights
+🎯 Highlight: Peak focus 9-11 AM, core tasks completed
+⚠️ Improvement: Frequent interruptions 3-4 PM, reserve block time
+📊 Trend: Deep work time increased 15% vs last week
 
-## 明日建议
-1. 继续保持上午深度工作时段
-2. 将邮件处理集中在下午4点后
-3. 预留30分钟用于明日计划
+## Tomorrow's Suggestions
+1. Maintain morning deep work routine
+2. Batch email processing after 4 PM
+3. Reserve 30 minutes for tomorrow's planning
 ```
 
 ## Data Storage
@@ -108,14 +117,14 @@ Auto-categorize activities into:
 ## Workflow
 
 ### Phase 1: Capture
-1. User says "开始 [activity]"
+1. User says "start [activity]"
 2. Record timestamp and activity name
 3. Auto-categorize based on keywords
 4. Confirm category with user if uncertain
 
 ### Phase 2: Track
 1. Monitor active activity
-2. Allow "暂停" (pause) and "继续" (resume)
+2. Allow "pause" and "resume"
 3. Handle interruptions gracefully
 4. Record end timestamp on completion
 
